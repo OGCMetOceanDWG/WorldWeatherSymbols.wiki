@@ -18,6 +18,7 @@ make zip
 ```
 ### Publish Release Package
 - upload WorldWeatherSymbols-x.y.z-png.zip to https://github.com/OGCMetOceanDWG/WorldWeatherSymbols/releases/tag/x.y.z
+
 ### Open Codebase Back up for Development
 ```bash
 vi VERSION.txt # update VERSION to x.y-dev
