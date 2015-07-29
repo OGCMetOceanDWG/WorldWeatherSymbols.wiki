@@ -27,5 +27,5 @@ git push origin master
 ```
 
 ### Announce
-- OGC MetOceanDWG
+- [OGC MetOceanDWG list](https://lists.opengeospatial.org/mailman/listinfo/meteo.dwg)
 - Twitter (tags: `#wmo`, `#ogc`, `#metocean`)
