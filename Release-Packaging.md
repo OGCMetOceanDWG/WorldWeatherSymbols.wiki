@@ -14,7 +14,7 @@ git push --tags
 ### Create Release Package
 ```bash
 # generate .zip release w/ static PNGs
-make zip
+make dist
 ```
 ### Publish Release Package
 - upload WorldWeatherSymbols-x.y.z-png.zip to https://github.com/OGCMetOceanDWG/WorldWeatherSymbols/releases/tag/x.y.z
