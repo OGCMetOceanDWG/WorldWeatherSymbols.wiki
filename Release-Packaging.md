@@ -22,6 +22,8 @@ make dist
 ### Open Codebase Back up for Development
 ```bash
 vi VERSION.txt # update VERSION to x.y-dev
+git commit -am 'back to dev'
+git push origin master
 ```
 
 ### Announce
